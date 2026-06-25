@@ -67,4 +67,4 @@ Unauthorized use against systems without permission may violate applicable laws 
 
 ## License
 
-Released under the MIT License.
+Released under the MIT License — see the [LICENSE](LICENSE) file for details.
